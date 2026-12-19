@@ -1,0 +1,6 @@
+{
+  "name": "Practicum Journal",
+  "description": "An editorial personal practicum blog and digital journal for a 4th-year Bachelor of Science in Information Technology student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
